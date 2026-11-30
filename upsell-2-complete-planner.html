@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Complete Renovation Planner | ₹299</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<!-- META PIXEL: paste your Meta Pixel code here inside <head>. -->
+<style>
+:root{
+  --ink:#1B2A38; --muted:#5B6770; --paper:#FFFFFF; --wall:#E3EBE0; --tape:#F5C518; --line:#D5DBD3; --green:#1E5B43;
+  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.55;font-size:17px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(2.1rem,7vw,3.6rem);font-weight:800}
+h2{font-size:clamp(1.5rem,4.5vw,2.1rem);font-weight:800}
+h3{font-size:1.1rem;font-weight:700}
+p{margin:0 0 1em}
+.tape{height:14px;background:repeating-linear-gradient(90deg,var(--tape) 0 28px,var(--ink) 28px 32px)}
+.hero{background:var(--wall);padding:36px 0 52px}
+.hero-grid{display:grid;gap:32px;align-items:center}
+.sub{font-size:1.1rem;color:#33424F;max-width:34em}
+.price{display:flex;align-items:baseline;gap:10px;margin:18px 0}
+.price b{font-family:var(--display);font-size:2.4rem}
+.price span{color:var(--muted)}
+.btn{display:inline-block;background:var(--ink);color:#fff;font:700 1.05rem var(--body);padding:15px 26px;border:0;border-radius:8px;cursor:pointer;text-decoration:none;width:100%;text-align:center}
+.btn:hover{background:#0f1a24}
+.btn:focus-visible,input:focus-visible{outline:3px solid var(--tape);outline-offset:2px}
+.btn[disabled]{opacity:.6;cursor:wait}
+@media(min-width:560px){.btn.inline{width:auto}}
+.sheet{background:#fff;border:2px solid var(--ink);border-radius:6px;overflow:hidden;font-size:.92rem}
+.sheet .bar{background:var(--ink);color:#fff;padding:8px 12px;font-weight:700;display:flex;justify-content:space-between}
+.sheet table{width:100%;border-collapse:collapse}
+.sheet th,.sheet td{border-bottom:1px solid var(--line);padding:8px 12px;text-align:left}
+.sheet th{background:#F2F5F0;font-size:.8rem;color:var(--muted)}
+.sheet td:last-child,.sheet th:last-child{text-align:right;width:34%}
+.sheet td:last-child{color:#9AA5A0}
+.sheet .tot td{background:var(--tape);font-weight:700;color:var(--ink);border:0}
+.note-small{font-size:.82rem;color:var(--muted);margin-top:8px}
+section{padding:48px 0}
+.grid3{display:grid;gap:18px}
+.item{border-left:6px solid var(--tape);padding:4px 0 4px 16px}
+.item p{color:#33424F;margin:0}
+.alt{background:#F6F8F5}
+ul.clean{margin:0;padding:0;list-style:none}
+ul.clean li{padding:8px 0 8px 30px;position:relative;border-bottom:1px solid var(--line)}
+ul.clean li::before{content:"";position:absolute;left:4px;top:15px;width:12px;height:12px;background:var(--green);border-radius:2px}
+ul.clean.no li::before{background:var(--muted)}
+.steps{counter-reset:s;display:grid;gap:14px}
+.steps div{counter-increment:s;padding-left:46px;position:relative}
+.steps div::before{content:counter(s);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;font:700 1rem var(--display);display:grid;place-items:center}
+.buy{background:var(--ink);color:#fff}
+.buy h2{color:#fff}
+.card{background:#fff;color:var(--ink);border-radius:10px;padding:24px;max-width:480px}
+label{display:block;font-weight:700;margin:14px 0 6px}
+input{width:100%;font:inherit;padding:13px 14px;border:2px solid var(--line);border-radius:8px}
+input:invalid:not(:placeholder-shown){border-color:#B3261E}
+#status{min-height:1.4em;margin-top:12px;font-size:.92rem;color:#B3261E}
+.buy .note-small{color:#C5CED6}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:700}
+details p{margin:10px 0 0;color:#33424F}
+footer{padding:28px 0;font-size:.85rem;color:var(--muted)}
+@media(min-width:800px){
+  .hero-grid{grid-template-columns:1.15fr 1fr}
+  .grid3{grid-template-columns:repeat(3,1fr)}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .btn{width:auto}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.yes{background:var(--green);font-size:1.15rem;padding:18px 26px}
+.yes:hover{background:#174a37}
+.no{display:block;margin-top:16px;text-align:center;color:var(--muted);font-size:.95rem;text-decoration:underline;text-underline-offset:3px}
+.badge{display:inline-block;background:var(--tape);color:var(--ink);font-weight:700;font-size:.85rem;padding:5px 10px;border-radius:4px;margin-bottom:14px}
+.decide{background:var(--ink);color:#fff}.decide h2{color:#fff}
+.decide .card p{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="tape" aria-hidden="true"></div>
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge">One more offer for your renovation</span>
+      <h1>Your budget is planned. Now plan the schedule.</h1>
+      <p class="sub">A 90-day timeline, room-by-room checklists, a mistakes list and a decisions log, with a dashboard showing progress, overdue tasks and your planned handover date.</p>
+      <div class="price"><b>₹299</b><span>one-time payment, Excel file</span></div>
+      <a class="btn inline yes" data-link="accept" href="#decide">Yes, add the Complete Planner for ₹299</a>
+    </div>
+    <div>
+      <div class="sheet" role="img" aria-label="Preview of the renovation timeline table">
+        <div class="bar"><span>Timeline</span><span>Day 1 to 90</span></div>
+        <table><tr><th>Task</th><th>Status</th></tr><tr><td>Mark electrical and plumbing points</td><td>Not started</td></tr><tr><td>Bathroom waterproofing and leak test</td><td>Not started</td></tr><tr class="tot"><td>Planned handover</td><td>auto</td></tr></table>
+      </div>
+      <p class="note-small">This preview shows the layout. You enter your own details.</p>
+    </div>
+  </div>
+</header>
+<section>
+  <div class="wrap">
+    <h2>What you get</h2>
+    <div class="grid3"><div class="item"><h3>90-day timeline and dashboard</h3><p>24 tasks in a suggested order. Dates calculate from your start date. See overdue tasks and your planned handover date.</p></div><div class="item"><h3>Room checklists</h3><p>40 items across living room, kitchen, bedrooms, bathroom, balcony and whole house.</p></div><div class="item"><h3>Mistakes list and decisions log</h3><p>14 common mistakes with what to do instead, and a log for every decision and change.</p></div></div>
+  </div>
+</section>
+<section class="alt">
+  <div class="wrap two">
+    <div><h2>How it works with your Budget Planner</h2><p>Your Budget Planner tracks money. This planner tracks time and work: what happens when, what is done, and what changed along the way.</p></div>
+    <div><h2>What it does not do</h2><ul class="clean no"><li>It does not include prices or a guaranteed timeline. Durations are suggestions you adjust with your contractor.</li><li>It is not a substitute for advice from an engineer, architect or lawyer.</li></ul></div>
+  </div>
+</section>
+<section class="decide" id="decide">
+  <div class="wrap">
+    <h2>Add this to your order?</h2>
+    <div class="card">
+      <p>Add the Complete Renovation Planner (₹299) to your order. Or skip it and continue.</p>
+      <a class="btn yes" data-link="accept" id="yesBtn" href="#decide">Yes, add the Complete Planner for ₹299</a>
+      <a class="no" data-link="decline" id="noBtn" href="#decide">No thanks, skip this offer</a>
+      <div id="status" role="status" aria-live="polite" style="color:#B3261E;font-size:.9rem;margin-top:12px"></div>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap">This is a planning tool. It does not promise any specific result or savings. For final decisions, consult your contractor or a qualified professional.</div></footer>
+<script>
+/* ===== SETTINGS: change only these two links ===== */
+const CONFIG = {
+  acceptLink: "",   // Where the YES button goes (your one-click upsell accept / payment link)
+  declineLink: ""   // Where the NO THANKS link goes (your next funnel page)
+};
+/* ================================================= */
+(function(){
+  document.querySelectorAll("[data-link]").forEach(function(a){
+    var url = a.getAttribute("data-link")==="accept" ? CONFIG.acceptLink : CONFIG.declineLink;
+    if(url){ a.href = url; }
+    else if(a.id){ a.addEventListener("click",function(e){ e.preventDefault(); document.getElementById("status").textContent="This link is not set yet. Add it in CONFIG."; }); }
+  });
+})();
+</script>
+</body>
+</html>
